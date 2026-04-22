@@ -1,0 +1,13 @@
+# Ignore everything
+*
+
+# Allow only these folders
+!ansible/
+!app/
+
+# Allow contents
+!ansible/**
+!app/**
+
+# Allow gitignore
+!.gitignore
